@@ -1,0 +1,98 @@
+# ============================================
+# GITIGNORE GLOBAL POUR FLUTTER + DJANGO
+# Dossiers : mobile_app (Flutter) / django_api (Django)
+# ============================================
+
+# -------------------------
+# FLUTTER / DART (mobile_app)
+# -------------------------
+mobile_app/build/
+mobile_app/.dart_tool/
+mobile_app/.packages
+mobile_app/pubspec.lock
+mobile_app/.flutter-plugins
+mobile_app/.flutter-plugins-dependencies
+mobile_app/.metadata
+mobile_app/ios/Flutter/Flutter.framework
+mobile_app/ios/Flutter/Flutter.podspec
+mobile_app/ios/Flutter/Generated.xcconfig
+mobile_app/ios/Flutter/ephemeral/
+mobile_app/android/.gradle/
+mobile_app/android/local.properties
+mobile_app/android/app/debug/
+mobile_app/android/app/profile/
+mobile_app/android/app/release/
+mobile_app/.idea/
+mobile_app/.vscode/
+mobile_app/.gradle/
+mobile_app/.DS_Store
+mobile_app/.pub/
+mobile_app/.melos_tool
+
+# IntelliJ related
+mobile_app/*.iml
+mobile_app/*.ipr
+mobile_app/*.iws
+
+# VS Code
+mobile_app/.vscode/
+
+# System files
+mobile_app/.DS_Store
+
+# -------------------------
+# DJANGO / PYTHON (django_api)
+# -------------------------
+django_api/__pycache__/
+django_api/**/*.py[cod]
+django_api/**/$py.class
+django_api/*.log
+django_api/*.pot
+django_api/*.pyc
+django_api/*.pyo
+django_api/*.mo
+django_api/db.sqlite3
+django_api/media/
+django_api/staticfiles/
+django_api/*.pid
+django_api/.env
+django_api/.venv/
+django_api/venv/
+django_api/env/
+django_api/ENV/
+django_api/env.bak/
+django_api/venv.bak/
+
+# Pytest / coverage
+django_api/.coverage
+django_api/.tox/
+django_api/nosetests.xml
+django_api/coverage.xml
+django_api/*.cover
+django_api/*.py,cover
+django_api/.hypothesis/
+
+# MyPy
+django_api/.mypy_cache/
+django_api/.dmypy.json
+django_api/dmypy.json
+
+# IDEs
+django_api/.idea/
+django_api/.vscode/
+django_api/*.swp
+django_api/*.swo
+django_api/*.bak
+
+# -------------------------
+# GLOBAL
+# -------------------------
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
