@@ -85,7 +85,7 @@
 				"header": [],
 				"body": {
 					"mode": "raw",
-					"raw": "{\r\n  \"refresh\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc2Mjk0Nzc4OCwiaWF0IjoxNzYyMzQyOTg4LCJqdGkiOiJhYWRkZDE5YTc3MGE0NDQ1ODBkODcxOGM2YzE5YzI3NCIsInVzZXJfaWQiOjF9.m8K3BgL3EzmUCRIFwTp0TOTDMMU_4zLlVt6Pemb86IE\"\r\n}",
+					"raw": "{\r\n  \"refresh\": \"\"\r\n}",
 					"options": {
 						"raw": {
 							"language": "json"
